@@ -13,6 +13,18 @@ Built on Unity Catalog (`ifs_crm` catalog), Delta Lake, PySpark, Databricks SQL,
 
 ---
 
+## CRM Sales Opportunities Dataset
+
+- **Source:** [Kaggle – CRM + Sales + Opportunities](https://www.kaggle.com/datasets/innocentmfa/crm-sales-opportunities)
+- **Tables:**
+  - `accounts.csv`: Customer firmographics (sector, revenue, employees, location, parent company)
+  - `products.csv`: Hardware product catalog, series, and suggested retail price
+  - `sales_teams.csv`: Sales agents, managers, and regional offices
+  - `sales_pipeline.csv`: ~8,800 opportunity records (`Prospecting`, `Engaging`, `Won`, `Lost`) with engage/close dates and deal values
+  - `data_dictionary.csv`: Field-level definitions
+
+---
+
 ## Architecture
 
 The pipeline follows the Medallion pattern: raw data lands in **Bronze**, is cleaned and joined in **Silver**, and is turned into business-ready outputs in **Gold**.
